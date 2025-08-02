@@ -25,24 +25,7 @@ A lightweight Unix shell implementation written in C that supports basic shell f
   - Command-line argument parsing
   - Process management with proper exit status handling
 
-## Prerequisites
-
-Before compiling and running the microshell, ensure you have the following installed:
-
-```bash
-sudo apt install git g++ libgtest-dev
-```
-
 ## Compilation
-
-To compile the microshell, navigate to the project directory and use the provided Makefile:
-
-```bash
-cd 08-microshell
-make
-```
-
-Alternatively, you can compile manually using gcc:
 
 ```bash
 gcc -o microshell microshell.c
@@ -61,7 +44,7 @@ Run the compiled microshell:
 ```bash
 $ ./microshell
 Enter a string: pwd
-/home/user/project/08-microshell
+/home/user/project/microshell
 Enter a string: cd ..
 Enter a string: pwd
 /home/user/project
@@ -116,26 +99,6 @@ ls > files.txt
 command 2> errors.log
 ```
 
-## Project Structure
-
-This microshell is part of the SPL01 System Programming in Linux course exercises:
-
-```
-08-microshell/
-├── microshell.c    # Main shell implementation
-├── Makefile        # Build configuration
-└── tests.cpp       # Unit tests
-```
-
-## Testing
-
-Run the included tests to verify functionality:
-
-```bash
-make
-./tests
-```
-
 ## Technical Details
 
 - **Language**: C
@@ -163,10 +126,6 @@ This is part of the [SPL01 System Programming in Linux course](https://www.udemy
 4. Add tests if applicable
 5. Submit a pull request
 
-## License
-
-This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
-
 ## Course Information
 
-This microshell implementation is exercise 08 from the SPL01 System Programming in Linux course. The course covers system programming concepts including process management, file I/O, and shell implementation.
+This microshell implementation is exercise 8 from the SPL01 System Programming in Linux course. The course covers system programming concepts including process management, file I/O, and shell implementation.
